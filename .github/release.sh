@@ -4,13 +4,12 @@
 # the same on a computer:
 #   HMGAPI_SDK=<unpacked SDK> .github/release.sh <tag> <author key>
 # The tag must be v<mod.json version>. The key must be the author key below
-# (.github/mod-key.pub): VysseCodes', the one the Wireless mod is signed with. It can
-# never change once a release is out: an update signed with another key doesn't install
-# over the old one, and HMG-API's catalogue refuses an entry whose key changed
-# (docs/mod-repos.md in HMG-API, section 5).
+# (.github/mod-key.pub): Phone Turn-by-Turn's own key, used for no other mod (one key per
+# mod, HMG-API's docs/mod-repos.md). Changing it later needs a key handover signed by
+# this key (key-handover.json, the mod reference's "Moving to a new key").
 set -e
 MOD=projection-tbt
-UUID=7251ce71-a146-8a1e-958b-dbffc6af7359
+UUID=e5b72fe0-5b85-8d49-9a2f-cd175f08e9cb
 TAG=${1:?usage: release.sh <tag> <author key>}; KEY=${2:?usage: release.sh <tag> <author key>}
 SDK=$(cd "${HMGAPI_SDK:?set HMGAPI_SDK to the unpacked HMG-API mod SDK}" && pwd)
 cd "$(dirname "$0")/.."

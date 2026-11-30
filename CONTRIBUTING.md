@@ -33,10 +33,10 @@ release. Publishing it is a maintainer's call. The run's summary has the
 `tools/catalog.py add` command for HMG-API's catalogue (finals), or the
 `tools/release-mods.txt` line (pre-releases, once the mod has a catalogue entry).
 
-- **Author key:** VysseCodes' (`7251ce71-…`, `.github/mod-key.pub`), the same as the
-  Wireless mod's: the key is per author, it's already on HMG-API's trusted list, and it
-  can never change once a release is out. So `MOD_KEY` only goes in a repository
-  VysseCodes controls: this one moves to Open-HMG before its first tag.
+- **Author key:** this mod's own (`e5b72fe0-…`, `.github/mod-key.pub`), signing no other
+  mod: one key per mod, as HMG-API's `docs/mod-repos.md` plans for Open-HMG's mods. HMG-API
+  lists it in `maps/authors.json` with the catalogue entry. Moving to another key later
+  needs a handover signed by this one (`key-handover.json`), so keep it backed up.
 - **`repo` in `mod.json`** must be this repository's address: the release refuses a tag
   otherwise (HMG-API's catalogue checks the download is a release of the entry's repo).
   Change it, and the link in HMG-API's `maps/authors.json`, when the repository moves.

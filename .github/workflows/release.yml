@@ -5,10 +5,9 @@
 # command for the catalogue PR in HMG-API (or, for a pre-release, its release-mods.txt line).
 #
 # Secret, in the "release" environment (v* tags only): MOD_KEY, the author key
-# (base64 of the PKCS#8 key file). Its public half is .github/mod-key.pub: VysseCodes'
-# key, the same as the Wireless mod's (author 7251ce71-..., HMG-API's maps/authors.json),
-# so it only goes in an environment VysseCodes controls. A tag is refused unless this
-# repository is mod.json's "repo" (the catalogue checks the download is a release of it).
+# (base64 of the PKCS#8 key file). Its public half is .github/mod-key.pub: this mod's
+# own key (author e5b72fe0-..., HMG-API's maps/authors.json), signing no other mod. A
+# tag is refused unless this repository is mod.json's "repo" (the catalogue checks the download is a release of it).
 name: Release
 
 on:
