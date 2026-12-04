@@ -2,14 +2,14 @@
   "id": "projection-tbt",
   "name": "Phone Turn-by-Turn (CarPlay + Android Auto)",
   "version": "1.0.0-beta.1",
-  "hmgapi": ">=1.1.0-rc.8",
+  "hmgapi": ">=1.1.0-rc.10",
   "authors": [
     "VysseCodes",
     "AwsomeFox",
     "Open-HMG contributors"
   ],
   "license": "AGPL-3.0",
-  "repo": "https://github.com/AwsomeFox/hmg-api-turn-by-turn",
+  "repo": "https://github.com/Open-HMG/projection-tbt",
   "nemesis_conflicts": [
     "projection.tbt",
     "enhanced.projection"
